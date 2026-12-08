@@ -1,0 +1,247 @@
+[
+ {
+  "lang": "fr",
+  "n": 1,
+  "slug": "compteur",
+  "file": "fr/01-compteur.mp4",
+  "caption": "Tu ne peux pas réduire ce que tu ne comptes pas. Un geste par taffe, et ta limite baisse chaque semaine.\n\n#arreterdevapoter #arreterlavape #sevrage #nicotine #android #vapecount"
+ },
+ {
+  "lang": "fr",
+  "n": 2,
+  "slug": "signes",
+  "file": "fr/02-signes.mp4",
+  "caption": "Combien tu en coches ? Commence par compter tes taffes, sans te juger.\n\n#arreterdevapoter #arreterlavape #sevrage #nicotine #android #vapecount"
+ },
+ {
+  "lang": "fr",
+  "n": 3,
+  "slug": "progressif",
+  "file": "fr/03-progressif.mp4",
+  "caption": "Pas prêt à tout arrêter demain ? Baisse un peu chaque semaine jusqu'à ton jour sans vape.\n\n#arreterdevapoter #arreterlavape #sevrage #nicotine #android #vapecount"
+ },
+ {
+  "lang": "fr",
+  "n": 4,
+  "slug": "sos",
+  "file": "fr/04-sos.mp4",
+  "caption": "Le bouton SOS te guide pendant 2 minutes : respiration, rappel de tes raisons, un message à envoyer.\n\n#arreterdevapoter #arreterlavape #sevrage #nicotine #android #vapecount"
+ },
+ {
+  "lang": "fr",
+  "n": 5,
+  "slug": "argent",
+  "file": "fr/05-argent.mp4",
+  "caption": "Fais le calcul avec tes vrais prix. Puis regarde ta cagnotte grossir à chaque taffe en moins.\n\n#arreterdevapoter #arreterlavape #sevrage #nicotine #android #vapecount"
+ },
+ {
+  "lang": "fr",
+  "n": 6,
+  "slug": "geste",
+  "file": "fr/06-geste.mp4",
+  "caption": "Widget, notification ou montre Wear OS : tu comptes sans même ouvrir l'app.\n\n#arreterdevapoter #arreterlavape #sevrage #nicotine #android #vapecount"
+ },
+ {
+  "lang": "fr",
+  "n": 7,
+  "slug": "victoires",
+  "file": "fr/07-victoires.mp4",
+  "caption": "Un jour sous ta limite, c'est déjà une victoire. L'app les garde toutes.\n\n#arreterdevapoter #arreterlavape #sevrage #nicotine #android #vapecount"
+ },
+ {
+  "lang": "de",
+  "n": 1,
+  "slug": "compteur",
+  "file": "de/01-compteur.mp4",
+  "caption": "Was du nicht zählst, kannst du nicht reduzieren. Ein Tipp pro Zug, und dein Limit sinkt jede Woche.\n\n#dampfenaufhören #nikotinfrei #rauchfrei #entzug #android #vapecount"
+ },
+ {
+  "lang": "de",
+  "n": 2,
+  "slug": "signes",
+  "file": "de/02-signes.mp4",
+  "caption": "Wie viele treffen auf dich zu? Fang an, deine Züge zu zählen, ganz ohne Druck.\n\n#dampfenaufhören #nikotinfrei #rauchfrei #entzug #android #vapecount"
+ },
+ {
+  "lang": "de",
+  "n": 3,
+  "slug": "progressif",
+  "file": "de/03-progressif.mp4",
+  "caption": "Nicht bereit, morgen komplett aufzuhören? Jede Woche ein bisschen weniger, bis zu deinem vapefreien Tag.\n\n#dampfenaufhören #nikotinfrei #rauchfrei #entzug #android #vapecount"
+ },
+ {
+  "lang": "de",
+  "n": 4,
+  "slug": "sos",
+  "file": "de/04-sos.mp4",
+  "caption": "Der SOS-Knopf begleitet dich 2 Minuten lang: Atmung, deine Gründe, eine Nachricht an jemanden.\n\n#dampfenaufhören #nikotinfrei #rauchfrei #entzug #android #vapecount"
+ },
+ {
+  "lang": "de",
+  "n": 5,
+  "slug": "argent",
+  "file": "de/05-argent.mp4",
+  "caption": "Rechne mit deinen echten Preisen nach. Dann sieh zu, wie dein Sparschwein mit jedem Zug weniger wächst.\n\n#dampfenaufhören #nikotinfrei #rauchfrei #entzug #android #vapecount"
+ },
+ {
+  "lang": "de",
+  "n": 6,
+  "slug": "geste",
+  "file": "de/06-geste.mp4",
+  "caption": "Widget, Benachrichtigung oder Wear-OS-Uhr: Du zählst, ohne die App zu öffnen.\n\n#dampfenaufhören #nikotinfrei #rauchfrei #entzug #android #vapecount"
+ },
+ {
+  "lang": "de",
+  "n": 7,
+  "slug": "victoires",
+  "file": "de/07-victoires.mp4",
+  "caption": "Ein Tag unter deinem Limit ist schon ein Erfolg. Die App hält jeden fest.\n\n#dampfenaufhören #nikotinfrei #rauchfrei #entzug #android #vapecount"
+ },
+ {
+  "lang": "en",
+  "n": 1,
+  "slug": "compteur",
+  "file": "en/01-compteur.mp4",
+  "caption": "You can't cut what you don't count. One tap per puff, and your limit drops every week.\n\n#quitvaping #quitnicotine #nicotinefree #vapefree #android #vapecount"
+ },
+ {
+  "lang": "en",
+  "n": 2,
+  "slug": "signes",
+  "file": "en/02-signes.mp4",
+  "caption": "How many did you tick? Start by counting your puffs, no judgment.\n\n#quitvaping #quitnicotine #nicotinefree #vapefree #android #vapecount"
+ },
+ {
+  "lang": "en",
+  "n": 3,
+  "slug": "progressif",
+  "file": "en/03-progressif.mp4",
+  "caption": "Not ready to stop everything tomorrow? Cut a little every week until your vape-free day.\n\n#quitvaping #quitnicotine #nicotinefree #vapefree #android #vapecount"
+ },
+ {
+  "lang": "en",
+  "n": 4,
+  "slug": "sos",
+  "file": "en/04-sos.mp4",
+  "caption": "The SOS button walks you through 2 minutes: breathing, your reasons, a message to someone.\n\n#quitvaping #quitnicotine #nicotinefree #vapefree #android #vapecount"
+ },
+ {
+  "lang": "en",
+  "n": 5,
+  "slug": "argent",
+  "file": "en/05-argent.mp4",
+  "caption": "Do the math with your real prices. Then watch your savings grow with every puff you skip.\n\n#quitvaping #quitnicotine #nicotinefree #vapefree #android #vapecount"
+ },
+ {
+  "lang": "en",
+  "n": 6,
+  "slug": "geste",
+  "file": "en/06-geste.mp4",
+  "caption": "Widget, notification or Wear OS watch: you count without even opening the app.\n\n#quitvaping #quitnicotine #nicotinefree #vapefree #android #vapecount"
+ },
+ {
+  "lang": "en",
+  "n": 7,
+  "slug": "victoires",
+  "file": "en/07-victoires.mp4",
+  "caption": "A day under your limit is already a win. The app keeps every one of them.\n\n#quitvaping #quitnicotine #nicotinefree #vapefree #android #vapecount"
+ },
+ {
+  "lang": "es",
+  "n": 1,
+  "slug": "compteur",
+  "file": "es/01-compteur.mp4",
+  "caption": "No puedes reducir lo que no cuentas. Un toque por calada, y tu límite baja cada semana.\n\n#dejardevapear #sinnicotina #dejardefumar #android #vapecount"
+ },
+ {
+  "lang": "es",
+  "n": 2,
+  "slug": "signes",
+  "file": "es/02-signes.mp4",
+  "caption": "¿Cuántas marcas? Empieza por contar tus caladas, sin juzgarte.\n\n#dejardevapear #sinnicotina #dejardefumar #android #vapecount"
+ },
+ {
+  "lang": "es",
+  "n": 3,
+  "slug": "progressif",
+  "file": "es/03-progressif.mp4",
+  "caption": "¿No estás listo para dejarlo todo mañana? Reduce un poco cada semana hasta tu día sin vapear.\n\n#dejardevapear #sinnicotina #dejardefumar #android #vapecount"
+ },
+ {
+  "lang": "es",
+  "n": 4,
+  "slug": "sos",
+  "file": "es/04-sos.mp4",
+  "caption": "El botón SOS te acompaña 2 minutos: respiración, tus motivos y un mensaje para alguien.\n\n#dejardevapear #sinnicotina #dejardefumar #android #vapecount"
+ },
+ {
+  "lang": "es",
+  "n": 5,
+  "slug": "argent",
+  "file": "es/05-argent.mp4",
+  "caption": "Haz la cuenta con tus precios reales. Luego mira cómo crece tu hucha con cada calada de menos.\n\n#dejardevapear #sinnicotina #dejardefumar #android #vapecount"
+ },
+ {
+  "lang": "es",
+  "n": 6,
+  "slug": "geste",
+  "file": "es/06-geste.mp4",
+  "caption": "Widget, notificación o reloj Wear OS: cuentas sin abrir la app.\n\n#dejardevapear #sinnicotina #dejardefumar #android #vapecount"
+ },
+ {
+  "lang": "es",
+  "n": 7,
+  "slug": "victoires",
+  "file": "es/07-victoires.mp4",
+  "caption": "Un día bajo tu límite ya es una victoria. La app las guarda todas.\n\n#dejardevapear #sinnicotina #dejardefumar #android #vapecount"
+ },
+ {
+  "lang": "it",
+  "n": 1,
+  "slug": "compteur",
+  "file": "it/01-compteur.mp4",
+  "caption": "Non puoi ridurre quello che non conti. Un tocco per tiro, e il tuo limite scende ogni settimana.\n\n#smetteredisvapare #senzanicotina #smetteredifumare #android #vapecount"
+ },
+ {
+  "lang": "it",
+  "n": 2,
+  "slug": "signes",
+  "file": "it/02-signes.mp4",
+  "caption": "Quanti ne hai spuntati? Inizia a contare i tuoi tiri, senza giudicarti.\n\n#smetteredisvapare #senzanicotina #smetteredifumare #android #vapecount"
+ },
+ {
+  "lang": "it",
+  "n": 3,
+  "slug": "progressif",
+  "file": "it/03-progressif.mp4",
+  "caption": "Non sei pronto a smettere tutto domani? Riduci un po' ogni settimana fino al tuo giorno senza svapo.\n\n#smetteredisvapare #senzanicotina #smetteredifumare #android #vapecount"
+ },
+ {
+  "lang": "it",
+  "n": 4,
+  "slug": "sos",
+  "file": "it/04-sos.mp4",
+  "caption": "Il pulsante SOS ti accompagna per 2 minuti: respiro, i tuoi motivi, un messaggio a qualcuno.\n\n#smetteredisvapare #senzanicotina #smetteredifumare #android #vapecount"
+ },
+ {
+  "lang": "it",
+  "n": 5,
+  "slug": "argent",
+  "file": "it/05-argent.mp4",
+  "caption": "Fai il conto con i tuoi prezzi reali. Poi guarda crescere il salvadanaio a ogni tiro in meno.\n\n#smetteredisvapare #senzanicotina #smetteredifumare #android #vapecount"
+ },
+ {
+  "lang": "it",
+  "n": 6,
+  "slug": "geste",
+  "file": "it/06-geste.mp4",
+  "caption": "Widget, notifica o orologio Wear OS: conti senza nemmeno aprire l'app.\n\n#smetteredisvapare #senzanicotina #smetteredifumare #android #vapecount"
+ },
+ {
+  "lang": "it",
+  "n": 7,
+  "slug": "victoires",
+  "file": "it/07-victoires.mp4",
+  "caption": "Un giorno sotto il limite è già una vittoria. L'app le tiene tutte.\n\n#smetteredisvapare #senzanicotina #smetteredifumare #android #vapecount"
+ }
+]
